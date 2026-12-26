@@ -131,7 +131,7 @@ class Wrapper(WrapperBase):
             log.error("reqData not has this key %s" % k)
 
         log.warning("reqData bytes md5sum is %s" % hashlib.md5(reqData.list[0].data).hexdigest())
-        log.info("I am infer logic...please inplement")
+        log.info("I am infer logic...please implement")
 
         r = Response()
         # return r.response_err(100)

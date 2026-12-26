@@ -925,7 +925,7 @@ class WrapperBase(metaclass=Metaclass):
     '''
 
     def wrapperInit(cls, config: {}) -> int:
-        raise NotImplementedError("Please Inplement Wrapper Class Method: wrapperInit(cls, config: {}) ")
+        raise NotImplementedError("Please Implement Wrapper Class Method: wrapperInit(cls, config: {}) ")
 
     '''
     服务逆初始化
@@ -935,7 +935,7 @@ class WrapperBase(metaclass=Metaclass):
     '''
 
     def wrapperFini(cls) -> int:
-        raise NotImplementedError("Please Inplement Wrapper Class Method: wrapperFini(cls) ")
+        raise NotImplementedError("Please Implement Wrapper Class Method: wrapperFini(cls) ")
 
     '''
     非会话模式计算接口,对应oneShot请求,可能存在并发调用
@@ -960,11 +960,11 @@ class WrapperBase(metaclass=Metaclass):
 
     def wrapperOnceExec(cls, params: {}, reqData: DataListCls, usrTag: str = "", persId: int = 0) -> Response:
         raise NotImplementedError(
-            "Please Inplement Wrapper Class Method: wrapperOnceExec(cls, usrTag: str, params: {}, reqData: [], respData: [], psrIds: [], psrCnt: int) ")
+            "Please Implement Wrapper Class Method: wrapperOnceExec(cls, usrTag: str, params: {}, reqData: [], respData: [], psrIds: [], psrCnt: int) ")
 
     def wrapperOnceExecAsync(cls, params: {}, reqData: DataListCls, sid: str, persId: int = 0) -> int:
         raise NotImplementedError(
-            "Please Inplement Wrapper Class Method: wrapperOnceExec(cls, usrTag: str, params: {}, reqData: [], respData: [], psrIds: [], psrCnt: int) ")
+            "Please Implement Wrapper Class Method: wrapperOnceExec(cls, usrTag: str, params: {}, reqData: [], respData: [], psrIds: [], psrCnt: int) ")
 
     def wrapperError(cls, ret: int) -> str:
         if ret == 100:

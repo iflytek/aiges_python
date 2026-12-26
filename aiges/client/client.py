@@ -69,7 +69,7 @@ class Client(object):
 
     def init_model(self, model):
         if model not in models:
-            raise NoSuchModelError("no such this model: %s" % model)
+            raise NoSuchModelError("no such model: %s" % model)
         self.input_tpl = InputData(model)
 
         # 初始化client对象 schema输入

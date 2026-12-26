@@ -79,7 +79,7 @@ def create_project(args):
     # 2. 渲染readme.md
     # 3. 渲染 wrapper.py
     # 4. 渲染 dockerfile
-    # 5. 渲染 requirments.txt
+    # 5. 渲染 requirements.txt
     # 假设先实现1个readme,以下是demo， 请自己优化
     initialize_project_dir(project_name, project_path)
 
